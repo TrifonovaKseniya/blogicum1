@@ -1,1 +1,1 @@
-https://github.com/Julia-8B31/django-sprint1
+https://github.com/TrifonovaKseniya/blogicum1
